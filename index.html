@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>DPI Config — Tùy chỉnh màu</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="header">
+      <h1>DPI CONFIG OB51</h1>
+      <p class="subtitle">Chọn cấu hình và tùy chỉnh màu giao diện</p>
+    </header>
+
+    <section class="controls">
+      <div class="color-pickers">
+        <label> Màu nền:
+          <input type="color" id="bgColor" value="#ffffff">
+        </label>
+        <label> Màu thẻ:
+          <input type="color" id="cardColor" value="#ffffff">
+        </label>
+        <label> Màu chữ:
+          <input type="color" id="textColor" value="#111111">
+        </label>
+        <label> Màu accent:
+          <input type="color" id="accentColor" value="#1e90ff">
+        </label>
+      </div>
+
+      <div class="export">
+        <button id="resetBtn">Reset màu</button>
+        <button id="exportBtn">Xuất cấu hình (JSON)</button>
+      </div>
+    </section>
+
+    <section class="card-wrapper">
+      <!-- Nội dung thẻ tách riêng để dễ chỉnh -->
+      <div class="card" id="configCard">
+        <div class="status">
+          <span class="dot online"></span>
+          <span class="status-text">Trạng thái: <strong>Online</strong></span>
+          <div class="time">Thời gian: <span id="timeText">--:--:--</span></div>
+        </div>
+
+        <form id="optionsForm" class="options">
+          <label><input type="radio" name="opt" value="antiband"> | Antiband Novebom |</label>
+          <label><input type="radio" name="opt" value="giam_thieu"> | Giảm Thiểu Nhẹ Tâm |</label>
+          <label><input type="radio" name="opt" value="fix_lag"> | Fix Lag Máy |</label>
+          <label><input type="radio" name="opt" value="buff_fps"> | Buff Fps Game |</label>
+          <label><input type="radio" name="opt" value="aimlock"> | Aimlock Gamer 85% |</label>
+          <label><input type="radio" name="opt" value="nhe_tam"> | Nhẹ Tâm V1 |</label>
+          <label><input type="radio" name="opt" value="hesot"> | Hesot V2 Antiband |</label>
+          <label><input type="radio" name="opt" value="aim_head"> | Aim Head Max |</label>
+          <label><input type="radio" name="opt" value="dpi"> | DPI |</label>
+          <label><input type="radio" name="opt" value="skill_aim"> | Skill Aim |</label>
+          <label><input type="radio" name="opt" value="head_lock_mods"> | Head Lock Mods |</label>
+          <label><input type="radio" name="opt" value="headlock"> | Headlock |</label>
+        </form>
+
+        <div class="footer">
+          <small class="coder">Coder: BY @Đinh Đức Nam</small>
+        </div>
+      </div>
+    </section>
+
+    <footer class="note">
+      <p>Mọi phần (HTML/CSS/JS) đã tách riêng. Thay đổi màu bằng bộ chọn phía trên.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
